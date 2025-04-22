@@ -20,23 +20,17 @@ for (let key in name) {
 
 ✅ Recommended Methods
 1. Classic for loop
-js
-Copy
-Edit
+
 for (let i = 0; i < name.length; i++) {
     console.log(name[i]);
 }
 2. for...of loop
-js
-Copy
-Edit
+
 for (let value of name) {
     console.log(value);
 }
 3. .forEach()
-js
-Copy
-Edit
+
 name.forEach((element, index, array) => {
     console.log(`${index}: ${element}`);
 });
@@ -45,17 +39,13 @@ Note: Cannot break or return a new array.
 Used for iteration and side effects.
 
 Modify values using .forEach()
-js
-Copy
-Edit
+
 name.forEach((element, idx, arr) => {
     arr[idx] = element + ' Modified';
 });
 console.log(name);
 🧪 Arrays Are Dynamic and Mutable
-js
-Copy
-Edit
+
 let arr1 = ['string', 1, 2, 7.5, true];
 let arr2 = arr1;
 arr2.push('New Value');
@@ -64,17 +54,13 @@ console.log(arr1); // arr1 also changed
 arr1 = [10, 20];
 console.log(arr2); // Still has old reference
 Object.freeze() to make immutable
-js
-Copy
-Edit
+
 arr1 = Object.freeze(arr1);
 // arr1.push(30); // ❌ Error
 🧠 Arrays Can Contain Anything
 An array can hold any data type, including numbers, strings, objects, and even functions.
 
-js
-Copy
-Edit
+
 let arr = [
   1,
   'string',
